@@ -1,0 +1,23 @@
+* {
+  margin :0%;
+  padding: 0%;
+  box-sizing: border-box;
+  font-family: helvecita neue;
+}
+html, 
+body{
+  height: 100%;
+  width: 100%;
+  background-color: black;
+  color: aliceblue;
+}
+
+input,button{
+  padding: 10px 20px;
+  margin: 10px;
+  font-size: 15px;
+  border-radius: 5px;
+  border-color: black;
+  background-color: rgb(33, 25, 25);
+  color: white;
+}

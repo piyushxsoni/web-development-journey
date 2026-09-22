@@ -1,5 +1,5 @@
     const RightCardContent = (props) => {
-  return (
+  return(
     <div className='absolute top-0 left-0 h-full w-full p-7 flex flex-col justify-between'>
         <h2 className="bg-white text-xl font-bold rounded-full h-10 w-10 flex justify-center items-center">{props.id}</h2>
         <div>
